@@ -490,5 +490,213 @@
         "thumbnail": "thumbs/collections/u9/12_haishi_nightfall.webp"
       }
     ]
+  },
+  {
+    "no": 10,
+    "thumbnail": "thumbs/collections/u10/13_black_hole.webp",
+    "width": 756,
+    "height": 1433,
+    "images": [
+      {
+        "url": "collections/u10/13_black_hole.webp",
+        "thumbnail": "thumbs/collections/u10/13_black_hole.webp"
+      },
+      {
+        "url": "collections/u10/14_blazing_sun.webp",
+        "thumbnail": "thumbs/collections/u10/14_blazing_sun.webp"
+      },
+      {
+        "url": "collections/u10/15_shattered_star.webp",
+        "thumbnail": "thumbs/collections/u10/15_shattered_star.webp"
+      },
+      {
+        "url": "collections/u10/16_ice_rift.webp",
+        "thumbnail": "thumbs/collections/u10/16_ice_rift.webp"
+      },
+      {
+        "url": "collections/u10/17_sleepless_city.webp",
+        "thumbnail": "thumbs/collections/u10/17_sleepless_city.webp"
+      },
+      {
+        "url": "collections/u10/18_eye_of_the_storm.webp",
+        "thumbnail": "thumbs/collections/u10/18_eye_of_the_storm.webp"
+      },
+      {
+        "url": "collections/u10/19_twin_stars.webp",
+        "thumbnail": "thumbs/collections/u10/19_twin_stars.webp"
+      },
+      {
+        "url": "collections/u10/20_crystal_core.webp",
+        "thumbnail": "thumbs/collections/u10/20_crystal_core.webp"
+      },
+      {
+        "url": "collections/u10/21_deep_sea.webp",
+        "thumbnail": "thumbs/collections/u10/21_deep_sea.webp"
+      },
+      {
+        "url": "collections/u10/22_toxic_marsh.webp",
+        "thumbnail": "thumbs/collections/u10/22_toxic_marsh.webp"
+      },
+      {
+        "url": "collections/u10/23_crimson_desert.webp",
+        "thumbnail": "thumbs/collections/u10/23_crimson_desert.webp"
+      },
+      {
+        "url": "collections/u10/24_jade_ring.webp",
+        "thumbnail": "thumbs/collections/u10/24_jade_ring.webp"
+      },
+      {
+        "url": "collections/u10/25_aurora.webp",
+        "thumbnail": "thumbs/collections/u10/25_aurora.webp"
+      },
+      {
+        "url": "collections/u10/26_rust_wasteland.webp",
+        "thumbnail": "thumbs/collections/u10/26_rust_wasteland.webp"
+      },
+      {
+        "url": "collections/u10/27_star_ring_throne.webp",
+        "thumbnail": "thumbs/collections/u10/27_star_ring_throne.webp"
+      },
+      {
+        "url": "collections/u10/28_blue_flame.webp",
+        "thumbnail": "thumbs/collections/u10/28_blue_flame.webp"
+      },
+      {
+        "url": "collections/u10/29_white_night.webp",
+        "thumbnail": "thumbs/collections/u10/29_white_night.webp"
+      },
+      {
+        "url": "collections/u10/30_golden_age.webp",
+        "thumbnail": "thumbs/collections/u10/30_golden_age.webp"
+      },
+      {
+        "url": "collections/u10/31_azure_abyss_black_hole.webp",
+        "thumbnail": "thumbs/collections/u10/31_azure_abyss_black_hole.webp"
+      },
+      {
+        "url": "collections/u10/32_galactic_vortex.webp",
+        "thumbnail": "thumbs/collections/u10/32_galactic_vortex.webp"
+      },
+      {
+        "url": "collections/u10/33_pulsar.webp",
+        "thumbnail": "thumbs/collections/u10/33_pulsar.webp"
+      },
+      {
+        "url": "collections/u10/34_stargate.webp",
+        "thumbnail": "thumbs/collections/u10/34_stargate.webp"
+      },
+      {
+        "url": "collections/u10/35_long_tail_comet.webp",
+        "thumbnail": "thumbs/collections/u10/35_long_tail_comet.webp"
+      },
+      {
+        "url": "collections/u10/36_supernova.webp",
+        "thumbnail": "thumbs/collections/u10/36_supernova.webp"
+      },
+      {
+        "url": "collections/u10/37_mechanical_celestial_sphere.webp",
+        "thumbnail": "thumbs/collections/u10/37_mechanical_celestial_sphere.webp"
+      },
+      {
+        "url": "collections/u10/38_fluorescent_star.webp",
+        "thumbnail": "thumbs/collections/u10/38_fluorescent_star.webp"
+      },
+      {
+        "url": "collections/u10/39_golden_veins.webp",
+        "thumbnail": "thumbs/collections/u10/39_golden_veins.webp"
+      },
+      {
+        "url": "collections/u10/40_cerulean_star.webp",
+        "thumbnail": "thumbs/collections/u10/40_cerulean_star.webp"
+      },
+      {
+        "url": "collections/u10/41_frost_core_shattered_star.webp",
+        "thumbnail": "thumbs/collections/u10/41_frost_core_shattered_star.webp"
+      },
+      {
+        "url": "collections/u10/42_crescent_giant.webp",
+        "thumbnail": "thumbs/collections/u10/42_crescent_giant.webp"
+      },
+      {
+        "url": "collections/u10/43_celestial_orbit.webp",
+        "thumbnail": "thumbs/collections/u10/43_celestial_orbit.webp"
+      },
+      {
+        "url": "collections/u10/44_meteor_shower.webp",
+        "thumbnail": "thumbs/collections/u10/44_meteor_shower.webp"
+      },
+      {
+        "url": "collections/u10/45_blood_moon.webp",
+        "thumbnail": "thumbs/collections/u10/45_blood_moon.webp"
+      },
+      {
+        "url": "collections/u10/46_crimson_eclipse.webp",
+        "thumbnail": "thumbs/collections/u10/46_crimson_eclipse.webp"
+      },
+      {
+        "url": "collections/u10/47_scarlet_storm.webp",
+        "thumbnail": "thumbs/collections/u10/47_scarlet_storm.webp"
+      },
+      {
+        "url": "collections/u10/48_emerald_vortex.webp",
+        "thumbnail": "thumbs/collections/u10/48_emerald_vortex.webp"
+      },
+      {
+        "url": "collections/u10/49_amethyst_prism_realm.webp",
+        "thumbnail": "thumbs/collections/u10/49_amethyst_prism_realm.webp"
+      },
+      {
+        "url": "collections/u10/50_ice_ring_giant.webp",
+        "thumbnail": "thumbs/collections/u10/50_ice_ring_giant.webp"
+      },
+      {
+        "url": "collections/u10/51_amber_ring.webp",
+        "thumbnail": "thumbs/collections/u10/51_amber_ring.webp"
+      },
+      {
+        "url": "collections/u10/52_neon_star.webp",
+        "thumbnail": "thumbs/collections/u10/52_neon_star.webp"
+      },
+      {
+        "url": "collections/u10/53_rose_cracked_ice.webp",
+        "thumbnail": "thumbs/collections/u10/53_rose_cracked_ice.webp"
+      },
+      {
+        "url": "collections/u10/54_cyan_flame_lava.webp",
+        "thumbnail": "thumbs/collections/u10/54_cyan_flame_lava.webp"
+      },
+      {
+        "url": "collections/u10/55_violet_lightning.webp",
+        "thumbnail": "thumbs/collections/u10/55_violet_lightning.webp"
+      },
+      {
+        "url": "collections/u10/56_binary_suns.webp",
+        "thumbnail": "thumbs/collections/u10/56_binary_suns.webp"
+      },
+      {
+        "url": "collections/u10/57_alien_flora.webp",
+        "thumbnail": "thumbs/collections/u10/57_alien_flora.webp"
+      },
+      {
+        "url": "collections/u10/58_ink_cosmos.webp",
+        "thumbnail": "thumbs/collections/u10/58_ink_cosmos.webp"
+      },
+      {
+        "url": "collections/u10/59_frosted_gas_giant.webp",
+        "thumbnail": "thumbs/collections/u10/59_frosted_gas_giant.webp"
+      },
+      {
+        "url": "collections/u10/60_gilded_galaxy.webp",
+        "thumbnail": "thumbs/collections/u10/60_gilded_galaxy.webp"
+      },
+      {
+        "url": "collections/u10/61_crimson_flame_stargate.webp",
+        "thumbnail": "thumbs/collections/u10/61_crimson_flame_stargate.webp"
+      },
+      {
+        "url": "collections/u10/62_homecoming.webp",
+        "thumbnail": "thumbs/collections/u10/62_homecoming.webp"
+      }
+    ]
   }
 ]
